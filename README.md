@@ -1,5 +1,6 @@
 # 💫 About Me:
 i am a engineering student
+i am learning git and github
 
 
 ## 🌐 Socials:
