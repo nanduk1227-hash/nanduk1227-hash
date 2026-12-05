@@ -16,5 +16,5 @@ Alongside software development, I am building an individual hardware-software-Io
 - Solving DSA problems consistently in C++ and strengthening core software fundamentals
 - Expanding into Web Development and AI/ML workflows
 - Developing real-time machine fault detection and predictive maintenance prototypes
--
+
 
